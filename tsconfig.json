@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    "src/app/Dashboard/components/ProductModal.js",
+    "src/app/support-chat/SupportChatBox.tsx",
+    "src/app/hook/useChatStream.js",
+    "src/app/map/page.js",
+    "src/app/page.tsx",
+    "src/app/Dashboard/components/DashboardTab.js"
+, "src/app/Dashboard/components/BrandTab.js", "src/app/Dashboard/components/SelectRole.js"  ],
+  "exclude": ["node_modules"]
+}
